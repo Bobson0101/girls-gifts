@@ -1,0 +1,24 @@
+{
+  "name": "alliance-gifts-live",
+  "main": "index.js",
+  "workers_dev": true,
+  "compatibility_date": "2026-03-25",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "browser": {
+    "binding": "BROWSER"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "alliance-gifts-db",
+      "database_id": "YOUR_D1_DATABASE_ID"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "* * * * *"
+    ]
+  }
+}

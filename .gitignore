@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+wrangler.jsonc
+wrangler.toml
+wrangler.json
+.env*
+.dev.vars*
+assets.js
+*.log
+*.sqlite*
+*.db
+*.zip
+.DS_Store

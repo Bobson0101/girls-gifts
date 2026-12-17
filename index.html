@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>三戰少女組｜少女組禮包兌換</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
+<body><header><b>三戰少女組</b><a href="https://welfare.qookkagames.com/convert#/" rel="noopener" target="_blank">官方兌換頁 ↗</a></header>
+<main><div id="app"><section class="hero"><div id="mode"></div><h1>少女組禮包兌換</h1><p>輸入兌換碼，依序為全組 <strong id="total">—</strong> 個角色兌換。</p>
+<form id="send"><input name="code" aria-label="兌換碼" placeholder="輸入公開禮包碼" maxlength="100" required><button disabled>全組兌換</button></form><small>按下即排隊送往官方，成功後無法撤回。兌換碼會公開顯示。請勿輸入個人專屬碼或帳號密碼。</small></section>
+<div id="msg" role="status"></div>
+<div class="columns"><div><section><h2>角色登記</h2><form id="add"><label>角色名稱<input name="name" placeholder="與遊戲內名稱完全一致" maxlength="64" required></label><label>角色編號<input name="id" inputmode="numeric" pattern="[0-9]{1,32}" placeholder="請輸入數字" maxlength="32" required></label>
+<label class="check"><input type="checkbox" required name="agree"><span id="agree">我已取得角色本人授權，同意將名稱及編號存於雲端，供持有網址的人查看、修改、刪除，並在提交共用碼時傳給 Qookka 兌換。</span></label><button disabled>登記角色</button><button type="button" id="back" hidden>取消編輯</button></form></section>
+<section><h2>全組名單</h2><div id="mine"></div><small><span id="ownership">持有網址即可編輯。排隊中及處理中的角色須等這輪結束。</span>移除會刪除該角色相關紀錄。</small></section></div>
+<section><h2>兌換紀錄</h2><button id="refresh">立即更新</button><small>最近 20 組 · 每 30 秒更新 · 全組可見 · 待核對請查遊戲信箱</small><div id="history"></div></section></div>
+</div><footer>三戰少女組 · 玩家自建工具 · 非遊戲官方網站</footer></main></body></html>
