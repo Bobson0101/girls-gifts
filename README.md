@@ -1,8 +1,8 @@
-# 三戰少女組｜少女組禮包兌換
+# 禮包批次兌換系統｜整合官方兌換頁
 
-Automated group gift code redemption system built with Cloudflare Workers, D1 and Playwright.
+This tool integrates Qookka’s official gift code redemption page using Cloudflare Workers, D1 and Playwright.
 
-多人共用的禮包兌換工具。成員可從手機或電腦管理角色名單，輸入一組公開兌換碼後，雲端依登記順序逐一處理，並顯示每位角色的結果。
+本工具整合 Qookka 官方禮包兌換頁。使用者可透過手機或電腦管理多個角色，只需輸入一次公開兌換碼，系統就會依登記順序逐一提交，並顯示每個角色的兌換結果。
 
 ## 使用方式
 
